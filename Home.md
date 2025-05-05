@@ -1,1 +1,1 @@
-Welcome to the dimworld wiki!
+I'll be keeping documentation here for any advanced systems.
